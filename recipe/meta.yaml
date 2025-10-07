@@ -1,5 +1,5 @@
 {% set name = "pyflyby" %}
-{% set version = "1.9.12" %}
+{% set version = "1.10.1" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 4001cd44764875b626085a78293dcd25d4abaa68779bc35bdbd2e6b5c76e124f
+  sha256: 726f07146d73f61f8c187c09c4a289f32be3ed7a3f6231fa603f4e413f51ea45
 
 build:
   number: 0
