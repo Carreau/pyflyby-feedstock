@@ -24,8 +24,8 @@ requirements:
     - pytest
     - python {{ python_min }}
     - setuptools
-    - meson-python>=0.18.0
-    - pybind11>=2.10.4
+    - meson-python >=0.18.0
+    - pybind11 >=2.10.4
     - {{ compiler('c') }}
     - {{ stdlib('c') }}
     - {{ compiler('cxx') }}
