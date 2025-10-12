@@ -22,7 +22,7 @@ requirements:
   host:
     - pip
     - pytest
-    - python {{ python_min }}
+    - python 3.11
     - setuptools
     - meson-python >=0.18.0
     - pybind11 >=2.10.4
@@ -34,7 +34,7 @@ requirements:
     - pyflakes
     - six
     - toml
-    - python >={{ python_min }}
+    - python >= 3.11
     - isort
     - black
 
