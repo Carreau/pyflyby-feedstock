@@ -24,8 +24,12 @@ requirements:
     - pytest
     - python {{ python_min }}
     - setuptools
-    - meson-python
-    - pybind11
+    - meson-python>=0.18.0
+    - pybind11>=2.10.4
+    - {{ compiler('c') }}
+    - {{ stdlib('c') }}
+    - {{ compiler('cxx') }}
+    - {{ compiler('fortran') }}
   run:
     - pyflakes
     - six
