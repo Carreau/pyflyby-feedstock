@@ -56,7 +56,7 @@ requirements:
     - pyflakes
     - six
     - toml
-    - python >={{ python_min }}
+    - python
     - isort
     - black
 
@@ -68,7 +68,7 @@ test:
     - py --help
   requires:
     - pip
-    - python {{ python_min }}
+    - python
 
 about:
   home: https://pypi.org/project/pyflyby/
